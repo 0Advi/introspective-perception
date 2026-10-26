@@ -40,7 +40,14 @@ uv run pytest -q
 ## Data that isn't in the repo
 
 The raw episodes (`data/**/*.h5`, 3.8 GB) and the calibration frames (`data/calib/*.pkl`) are too
-large for git. To regenerate them:
+large for git. They are attached to the [`data-v1` release](https://github.com/0Advi/introspective-perception/releases/tag/data-v1).
+This downloads, checks (SHA-256) and unpacks them into `data/`:
+
+```bash
+bash scripts/download_data.sh             # all of it, or name parts: dataset pilot pilot2 calib
+```
+
+Or regenerate them from scratch:
 
 ```bash
 uv run python scripts/collect.py --split train --episodes 120          # likewise val 25, test_in_distribution 20, test_held_out 30
