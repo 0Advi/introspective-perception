@@ -1,0 +1,35 @@
+[project]
+name = "introspect"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "0Advi", email = "159749709+0Advi@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.162.0",
+    "h5py>=3.16.0",
+    "metadrive-simulator>=0.4.3",
+    "opencv-python>=5.0.0.93",
+    "pandas>=3.1.0",
+    "scikit-learn>=1.9.1",
+    "torch>=2.14.1",
+    "torchvision>=0.29.1",
+    "ultralytics>=8.4.188",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+introspect = "introspect:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]  # lets tests import the demo app package (app/)

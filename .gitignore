@@ -1,0 +1,12 @@
+# environment / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# raw data: too large for git (3.8 GB); regenerate with the scripts (see README)
+data/**/*.h5
+data/**/*.tmp
+data/calib/*.pkl
+data/dataset/introspection/parts/

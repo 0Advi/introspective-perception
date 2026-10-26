@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Introspective Perception</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">◎</span> Introspective Perception <span class="sub">predicting camera-detector failure before it happens</span></div>
+  <nav>
+    <button data-tab="live" class="active">Live</button>
+    <button data-tab="replay">Replay</button>
+    <button data-tab="how">How it works</button>
+    <button data-tab="results">Training &amp; results</button>
+  </nav>
+</header>
+
+<!-- ======================= LIVE ======================= -->
+<section id="tab-live" class="tab active">
+  <div class="live-grid">
+    <div class="main-col">
+      <div class="card view-card">
+        <div class="view-head">
+          <div><b>Camera after weather effects</b> → frozen YOLOv8n</div>
+          <div class="toggles">
+            <label><input type="checkbox" id="lv-show-gt" checked> ground truth</label>
+            <label><input type="checkbox" id="lv-show-det" checked> detections</label>
+            <label><input type="checkbox" id="lv-show-zone" checked> braking zone</label>
+          </div>
+        </div>
+        <div class="view-wrap">
+          <canvas id="lv-canvas" width="640" height="360"></canvas>
+          <div id="lv-overlay-msg" class="overlay-msg">Press <b>Start simulator</b> to launch MetaDrive + YOLOv8n.</div>
+          <div id="lv-fail-badge" class="fail-badge hidden">PERCEPTION FAILURE</div>
+          <div id="lv-caption" class="caption hidden"></div>
+          <div id="lv-progress" class="progress hidden"><div></div></div>
+        </div>
+        <div class="hud" id="lv-hud">—</div>
+        <div class="legend">
+          <span><i class="sw" style="background:var(--ok)"></i>GT detected</span>
+          <span><i class="sw" style="background:var(--bad)"></i>GT missed in braking zone</span>
+          <span><i class="sw" style="background:var(--warn)"></i>GT missed elsewhere</span>
+          <span><i class="sw" style="background:var(--det)"></i>detection (conf ≥ 0.25)</span>
+          <span><i class="sw" style="background:var(--phantom)"></i>phantom in braking zone</span>
+          <span><i class="sw zone"></i>braking zone corridor</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">Monitor timeline <span class="muted">— predicted risk vs. actual ground-truth failures (last 30 s)</span></div>
+        <canvas id="lv-timeline" class="timeline" height="170"></canvas>
+        <div class="legend">
+          <span><i class="sw line" style="background:var(--accent)"></i>risk score (monitor)</span>
+          <span><i class="sw" style="background:rgba(239,68,68,.45)"></i>actual failure frame (GT)</span>
+          <span><i class="sw" style="background:rgba(245,158,11,.25)"></i>Caution</span>
+          <span><i class="sw" style="background:rgba(239,68,68,.18)"></i>Critical</span>
+          <span><i class="sw" style="background:var(--ok)"></i>warned before failure (bracket = lead)</span>
+          <span><i class="sw" style="background:var(--bad)"></i>failure with no warning</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">What the monitor sees <span class="muted">— the detector's own outputs, frame by frame (inputs to the GRU)</span></div>
+        <div id="lv-signals" class="sparks"></div>
+      </div>
+    </div>
+
+    <div class="side-col">
+      <div class="card">
+        <div class="row between">
+          <div id="lv-status" class="status">simulator not started</div>
+          <button id="lv-start" class="primary">Start simulator</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title row between"><span>Guided scenarios <span class="muted small">unseen maps</span></span>
+          <button class="mini hidden" id="lv-scn-stop">stop</button></div>
+        <div id="lv-scenarios" class="scn-list"></div>
+      </div>
+
+      <div class="card monitor-card">
+        <div class="card-title">Monitor output <span class="tag prelim">preliminary model</span></div>
+        <div class="gauge-row">
+          <canvas id="lv-gauge" width="220" height="130"></canvas>
+          <div class="fallback-box">
+            <div class="muted small">Fallback level</div>
+            <div id="lv-fallback" class="fallback normal">NORMAL</div>
+            <div class="small" id="lv-target">cruise —</div>
+          </div>
+        </div>
+        <div class="row small">
+          <label class="lbl grow">Monitor model
+            <select id="lv-monitor"></select></label>
+        </div>
+        <div class="small muted">Risk = GRU monitor's score that a safety-relevant perception failure happens within the next 5 frames (0.5 s). Trained with class re-weighting, so it is a ranking score, not a calibrated probability.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Warning scorecard <span class="muted small">this episode</span></div>
+        <div id="lv-score" class="score"></div>
+        <div class="small muted">A failure onset counts as warned if the fallback was already in Caution/Critical right before it.
+          The cost of warning is the share of time spent driving slower.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Episode</div>
+        <div class="row">
+          <label class="lbl">Map seed <input type="number" id="lv-seed" value="905" min="0" max="5000" step="1"></label>
+          <label class="lbl grow">Cruise <span id="lv-speed-val">45</span> km/h
+            <input type="range" id="lv-speed" min="20" max="70" step="5" value="45"></label>
+        </div>
+        <div class="row">
+          <button id="lv-reset">⟲ New episode</button>
+          <button id="lv-play" class="primary">▶ Play</button>
+          <button id="lv-step">Step ›</button>
+        </div>
+        <div class="row small">
+          <label><input type="checkbox" id="lv-apply-fallback" checked> apply fallback to driving (slow down)</label>
+        </div>
+        <div class="row small">
+          <label><input type="checkbox" id="lv-auto-hazards"> random scripted hazards on reset (as in data collection)</label>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title row between"><span>Weather (calibrated level 0–1)</span>
+          <span><button class="mini" id="lv-fog-ramp">fog rolls in</button> <button class="mini" id="lv-clear">clear</button></span></div>
+        <div id="lv-weather"></div>
+        <div class="small muted">Same level ≈ same recall loss for the frozen detector, whatever the effect.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Trigger a hazard now</div>
+        <div class="row wrap">
+          <button class="hz" data-kind="ped_stepout">Pedestrian steps out</button>
+          <button class="hz" data-kind="occluded_stepout">Hidden pedestrian (behind van)</button>
+          <button class="hz" data-kind="stalled_car">Stalled car ahead</button>
+        </div>
+        <div id="lv-events" class="events"></div>
+      </div>
+
+      <div class="card note">
+        <b>Safety note.</b> The ego is driven by the data-collection autopilot (MetaDrive IDM), which still has a
+        <b>ground-truth safety brake</b>. The monitor's fallback only lowers its cruise speed
+        (Normal 100% · Caution 70% · Critical 40%). Closed-loop driving <i>without</i> the oracle brake is future work.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= REPLAY ======================= -->
+<section id="tab-replay" class="tab">
+  <div class="replay-grid">
+    <div class="card ep-list-card">
+      <div class="row between">
+        <label class="lbl">Data <select id="rp-root"></select></label>
+        <label class="lbl">Split <select id="rp-split"><option value="">all</option></select></label>
+      </div>
+      <div class="ep-list" id="rp-list"></div>
+      <div class="small muted">★ = the live monitor was trained on this map (frames are not a fair test).</div>
+    </div>
+    <div class="main-col">
+      <div class="card view-card">
+        <div class="view-head">
+          <div id="rp-title"><b>Pick an episode</b></div>
+          <div class="toggles">
+            <label><input type="checkbox" id="rp-show-gt" checked> ground truth</label>
+            <label><input type="checkbox" id="rp-show-det" checked> detections</label>
+            <label><input type="checkbox" id="rp-show-zone" checked> braking zone</label>
+          </div>
+        </div>
+        <div class="view-wrap">
+          <canvas id="rp-canvas" width="640" height="360"></canvas>
+          <div id="rp-fail-badge" class="fail-badge hidden">PERCEPTION FAILURE</div>
+        </div>
+        <div class="row scrub">
+          <button id="rp-prev">‹</button>
+          <button id="rp-play" class="primary">▶</button>
+          <button id="rp-next">›</button>
+          <input type="range" id="rp-slider" min="0" max="0" value="0" class="grow">
+          <span id="rp-frame-no" class="mono">0 / 0</span>
+        </div>
+        <div class="hud" id="rp-hud">—</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Episode timeline <span class="muted">— monitor risk vs. GT failures; condition levels below (click to seek)</span></div>
+        <canvas id="rp-timeline" class="timeline" height="230"></canvas>
+        <div class="legend" id="rp-legend"></div>
+      </div>
+      <div class="card small" id="rp-meta"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= HOW IT WORKS ======================= -->
+<section id="tab-how" class="tab">
+  <div class="how">
+    <div class="card">
+      <h2>The idea</h2>
+      <p>A camera object detector does not know when it is failing. We keep the detector <b>frozen</b> (YOLOv8n, COCO weights)
+        and train a small <b>introspective monitor</b> that watches the detector's own outputs over time and predicts,
+        a few frames <i>ahead</i>, that a safety-relevant failure is coming. The car can then fall back to cautious driving
+        before the failure matters.</p>
+      <div class="pipeline">
+        <div class="stage"><b>Camera</b><span>MetaDrive, 640×360, 10 Hz, with metric depth &amp; instance masks</span></div>
+        <div class="arrow">→</div>
+        <div class="stage"><b>Weather effects</b><span>fog · rain · night · glare · blur, physically based, calibrated level 0–1</span></div>
+        <div class="arrow">→</div>
+        <div class="stage"><b>Frozen YOLOv8n</b><span>boxes + confidences (conf ≥ 0.1 kept)</span></div>
+        <div class="arrow">→</div>
+        <div class="stage"><b>Signals</b><span>confidence statistics, plus through forward hooks: MC-dropout spread, head-ensemble disagreement, Mahalanobis feature distance</span></div>
+        <div class="arrow">→</div>
+        <div class="stage"><b>Temporal monitor</b><span>GRU over the last 8 frames → risk of failure within 0.5 s</span></div>
+        <div class="arrow">→</div>
+        <div class="stage"><b>Fallback</b><span>Normal / Caution / Critical with hysteresis → lower speed</span></div>
+      </div>
+      <p class="small muted">Because CARLA cannot run on this Apple M1 laptop, the simulator is MetaDrive behind a backend interface;
+        everything downstream only sees a simulator-agnostic <code>Frame</code>.</p>
+    </div>
+
+    <div class="two">
+      <div class="card">
+        <h2>What counts as a failure?</h2>
+        <p>Only failures that matter for braking. The <b>braking zone</b> is the stretch of the ego's route it needs to stop:</p>
+        <div class="formula">d = v · t<sub>react</sub> + v² / (2a) &nbsp;=&nbsp; v · 1.5 s + v² / 8 &nbsp; (≥ 10 m)</div>
+        <table class="mini-table" id="how-zone-table"></table>
+        <p>A frame is a <b class="bad">failure</b> if a fairly visible object (≥ 30% visible, ≥ 60 px) on the route inside the zone is
+          <b>missed</b> (no detection with IoU ≥ 0.5, conf ≥ 0.25), or a <b>phantom</b> detection points at empty road in the zone.
+          Pedestrians about to step into the lane count too. Distances are measured <i>along the route</i>, so a car around a bend counts and one in the next lane does not.</p>
+        <p>The monitor's target is the <b>forecast label</b>: "a failure happens in frames t … t+5" (0.5 s ahead).</p>
+      </div>
+      <div class="card">
+        <h2>Hazards</h2>
+        <p>Random traffic rarely produces the moments that matter, so episodes get scripted hazards:</p>
+        <ul>
+          <li><b>Pedestrian step-out</b> — a pedestrian walks into the ego lane 2.5–4.5 s ahead and does not wait.</li>
+          <li><b>Hidden pedestrian</b> — a van/SUV parked beside the lane hides a pedestrian who dashes out when the ego is 2–3 s away. The classic clear-weather failure: the person appears late and only partly visible.</li>
+          <li><b>Stalled car</b> — a broken-down car in the ego lane, placed just past a bend so it is seen late.</li>
+        </ul>
+        <h2>The fallback</h2>
+        <p>Risk ≥ τ1 → <span class="fallback caution inline">CAUTION</span> (70% cruise speed), ≥ τ2 → <span class="fallback critical inline">CRITICAL</span> (40%) immediately;
+          stepping down needs 1 s below 80% of the threshold (hysteresis, so it does not flicker). τ1 / τ2 are set per model at a 20% / 5% false-alarm
+          rate on its training frames (0.54 / 0.80 for the live model). The proposal tunes them on the validation split and adds a larger following gap
+          and a controlled stop; both are still to do.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Five calibrated weather effects</h2>
+      <p>Each effect is applied to the clean render using the depth map (e.g. fog = Koschmieder attenuation, night = low ambient + headlights + sensor noise,
+        glare = low sun with veiling glare and ghosts). Raw severities are not comparable across effects, so a calibration maps a shared
+        <b>level</b> to each effect's severity such that the same level costs the frozen detector the same fraction of recall.</p>
+      <img src="/media/contact_sheet.jpg" class="contact" alt="Contact sheet of the five weather effects at several levels">
+      <div id="how-calib" class="small muted"></div>
+    </div>
+
+    <div class="card">
+      <h2>Train / test design</h2>
+      <p>Map seeds play the role of towns. The monitor is trained on <b>rain, night and blur</b> and tested on maps it has never seen, both under the same
+        conditions (in-distribution) and under <b>held-out weather</b> it never saw in training: fog, glare and rain+night combined. The question is
+        whether introspection transfers to new kinds of degradation.</p>
+      <p class="small muted">Current status: the uncertainty signals are implemented with forward hooks on the frozen detector:
+        last-layer MC dropout (8 passes), a 3-member last-layer head ensemble fine-tuned on clear frames, and the Mahalanobis distance of
+        pooled backbone features from clear-weather statistics. Their comparison (RQ1) is on the Results page. The live monitor in this app
+        is still the <b>preliminary</b> GRU on cheap detector signals (120 training maps, ~31k frames; tested on 20 + 30 unseen maps).
+        The closed-loop evaluation (RQ4) is not done yet.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= RESULTS ======================= -->
+<section id="tab-results" class="tab">
+  <div class="results">
+    <div class="card row between">
+      <label class="lbl">Data root <select id="rs-root"></select></label>
+      <div class="row">
+        <button id="rs-retrain">Retrain monitor on this root</button>
+        <span id="rs-retrain-status" class="small muted"></span>
+      </div>
+    </div>
+    <pre id="rs-log" class="log hidden"></pre>
+    <div class="two">
+      <div class="card">
+        <div class="card-title">Dataset &amp; Gate 1 <span class="muted">(frame failure rate must be 5–25%)</span></div>
+        <div id="rs-stats"></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Failure rate by condition</div>
+        <canvas id="rs-cond" class="chart" height="260"></canvas>
+        <div class="legend" id="rs-cond-legend"></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title">Preliminary monitor <span class="tag prelim">preliminary</span> <span class="muted" id="rs-note"></span></div>
+      <div id="rs-table"></div>
+    </div>
+    <div class="card" id="rq1-card">
+      <div class="card-title">RQ1 — which signals predict failure? <span class="muted">alone and combined; MC dropout, head ensemble and Mahalanobis read through forward hooks on the frozen YOLOv8n</span></div>
+      <div id="rq1-empty" class="muted small hidden">No RQ1 results for this root yet: run <code>scripts/extract_introspection.py</code> then <code>scripts/rq1_signals.py</code>.</div>
+      <div id="rq1-body">
+        <div class="two">
+          <div>
+            <div class="small muted">Each signal alone, as a raw score (no learning): AUROC</div>
+            <canvas id="rq1-single" class="chart" height="230"></canvas>
+            <div class="legend"><span><i class="sw" style="background:#38bdf8"></i>in-distribution</span><span><i class="sw" style="background:#f59e0b"></i>held-out weather</span><span class="muted">dashed line: chance (0.5)</span></div>
+          </div>
+          <div>
+            <div class="small muted">Learned monitors on signal groups: held-out-weather AUROC (GRU, mean ± std over seeds) vs single-frame logistic</div>
+            <canvas id="rq1-learned" class="chart" height="230"></canvas>
+            <div class="legend"><span><i class="sw" style="background:#22c55e"></i>GRU (temporal)</span><span><i class="sw" style="background:#a78bfa"></i>logistic (single frame)</span></div>
+          </div>
+        </div>
+        <div id="rq1-table" style="margin-top:10px"></div>
+      </div>
+    </div>
+    <div class="card" id="lat-card">
+      <div class="card-title">Runtime cost <span class="muted">— objective 7: the monitor should add under 10 ms per frame</span></div>
+      <div id="lat-body"></div>
+    </div>
+    <div class="card hidden" id="rs-compare-card">
+      <div class="card-title">Pilot → full dataset <span class="muted">— same models and signals, ~8× more training data</span></div>
+      <div id="rs-compare"></div>
+    </div>
+    <div class="card">
+      <div class="card-title">Operating-point explorer <span class="muted">— pick an alarm threshold and see what it buys and what it costs</span></div>
+      <div class="explorer">
+        <div>
+          <div class="row"><label class="lbl grow">Model <select id="ox-model"></select></label></div>
+          <div class="row"><label class="lbl grow">Test set <select id="ox-test"><option value="held_out_weather">held-out weather (fog, glare, rain+night)</option><option value="in_distribution">in-distribution (unseen maps)</option></select></label></div>
+          <label class="lbl">Alarm threshold <b id="ox-thr-v" class="mono">0.50</b><input type="range" id="ox-thr" min="0.02" max="0.98" step="0.01" value="0.5"></label>
+          <div class="kv" id="ox-kv"></div>
+          <div class="small muted" style="margin-top:8px">Alarm = risk ≥ threshold on a frame (no hysteresis). Forecast target: a failure within the next 5 frames.
+            "Onsets warned": the alarm was on right before a failure started (lead up to 2 s).</div>
+        </div>
+        <div><div class="small muted">Safety vs availability: share of failure onsets warned in advance vs share of time in alarm (driving cautiously)</div>
+          <canvas id="ox-sa" class="chart" height="300"></canvas></div>
+        <div><div class="small muted">Risk–coverage: if perception is only trusted while the monitor is calm, how many trusted frames still fail?</div>
+          <canvas id="ox-rc" class="chart" height="300"></canvas></div>
+      </div>
+      <div class="legend" id="ox-legend"></div>
+    </div>
+    <div class="two">
+      <div class="card">
+        <div class="card-title">ROC on held-out weather</div>
+        <canvas id="rs-roc" class="chart" height="320"></canvas>
+        <div class="legend" id="rs-roc-legend"></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Logistic-regression coefficients <span class="muted">(standardised signals)</span></div>
+        <canvas id="rs-coef" class="chart" height="320"></canvas>
+        <div class="legend"><span><i class="sw" style="background:var(--accent)"></i>all signals</span><span><i class="sw" style="background:var(--warn)"></i>detector signals only</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title row between"><span>Test-episode timeline</span><select id="rs-ep"></select></div>
+      <canvas id="rs-timeline" class="timeline" height="220"></canvas>
+      <div class="legend" id="rs-tl-legend"></div>
+    </div>
+  </div>
+</section>
+
+<script src="/static/charts.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

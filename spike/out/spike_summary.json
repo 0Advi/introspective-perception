@@ -1,0 +1,127 @@
+{
+  "latency_ms": {
+    "sim_step_median": 283.5,
+    "yolo_mps_median": 25.1,
+    "yolo_mps_p95": 36.1
+  },
+  "torch": "2.14.1",
+  "recall": {
+    "clear": {
+      "vehicle": {
+        "all_visible": [
+          0.401,
+          3462
+        ],
+        "within_50m": [
+          0.686,
+          1563
+        ],
+        "ego_lane_40m": [
+          0.812,
+          341
+        ],
+        "braking_zone": [
+          0.846,
+          52
+        ]
+      },
+      "person": {
+        "all_visible": [
+          0.78,
+          695
+        ],
+        "within_50m": [
+          0.832,
+          636
+        ],
+        "ego_lane_40m": [
+          0.906,
+          319
+        ],
+        "braking_zone": [
+          0.884,
+          189
+        ]
+      },
+      "phantoms_per_frame": 1.281
+    },
+    "fog": {
+      "vehicle": {
+        "all_visible": [
+          0.199,
+          3462
+        ],
+        "within_50m": [
+          0.441,
+          1563
+        ],
+        "ego_lane_40m": [
+          0.73,
+          341
+        ],
+        "braking_zone": [
+          0.904,
+          52
+        ]
+      },
+      "person": {
+        "all_visible": [
+          0.642,
+          695
+        ],
+        "within_50m": [
+          0.701,
+          636
+        ],
+        "ego_lane_40m": [
+          0.837,
+          319
+        ],
+        "braking_zone": [
+          0.862,
+          189
+        ]
+      },
+      "phantoms_per_frame": 0.359
+    },
+    "night": {
+      "vehicle": {
+        "all_visible": [
+          0.329,
+          3462
+        ],
+        "within_50m": [
+          0.603,
+          1563
+        ],
+        "ego_lane_40m": [
+          0.757,
+          341
+        ],
+        "braking_zone": [
+          0.788,
+          52
+        ]
+      },
+      "person": {
+        "all_visible": [
+          0.744,
+          695
+        ],
+        "within_50m": [
+          0.8,
+          636
+        ],
+        "ego_lane_40m": [
+          0.875,
+          319
+        ],
+        "braking_zone": [
+          0.857,
+          189
+        ]
+      },
+      "phantoms_per_frame": 0.74
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "description": "Map seeds play the role of CARLA towns; held-out conditions test generalisation (RQ3).",
+  "train": {
+    "seeds": [
+      0,
+      600
+    ],
+    "effects": [
+      "rain",
+      "night",
+      "blur"
+    ],
+    "forbidden_pairs": [
+      [
+        "rain",
+        "night"
+      ]
+    ],
+    "p_clear": 0.15
+  },
+  "val": {
+    "seeds": [
+      600,
+      700
+    ],
+    "effects": [
+      "rain",
+      "night",
+      "blur"
+    ],
+    "forbidden_pairs": [
+      [
+        "rain",
+        "night"
+      ]
+    ],
+    "p_clear": 0.15
+  },
+  "test_in_distribution": {
+    "seeds": [
+      700,
+      800
+    ],
+    "effects": [
+      "rain",
+      "night",
+      "blur"
+    ],
+    "forbidden_pairs": [
+      [
+        "rain",
+        "night"
+      ]
+    ],
+    "p_clear": 0.15
+  },
+  "test_held_out": {
+    "seeds": [
+      700,
+      800
+    ],
+    "effects": [
+      "fog",
+      "glare"
+    ],
+    "combos": [
+      [
+        "rain",
+        "night"
+      ]
+    ],
+    "p_clear": 0.0
+  },
+  "calibration": {
+    "seeds": [
+      900,
+      906
+    ],
+    "note": "used only by scripts/calibrate_corruptions.py"
+  }
+}

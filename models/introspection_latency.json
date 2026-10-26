@@ -1,0 +1,31 @@
+{
+  "device": "mps",
+  "frames": 150,
+  "detector_only": {
+    "median_ms": 16.84,
+    "p90_ms": 18.48
+  },
+  "T8_K3": {
+    "detector_ms": 19.83,
+    "heads_ms": 8.64,
+    "signals_ms": 1.58,
+    "added_ms": 10.16,
+    "added_p90_ms": 16.27
+  },
+  "T4_K3": {
+    "detector_ms": 19.46,
+    "heads_ms": 6.76,
+    "signals_ms": 0.85,
+    "added_ms": 7.83,
+    "added_p90_ms": 12.0
+  },
+  "T8_K0": {
+    "detector_ms": 20.24,
+    "heads_ms": 7.35,
+    "signals_ms": 1.53,
+    "added_ms": 8.83,
+    "added_p90_ms": 15.49
+  },
+  "cheap_signals_ms": 1.43,
+  "gru_update_ms": 0.26
+}

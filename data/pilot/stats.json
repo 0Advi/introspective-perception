@@ -1,0 +1,143 @@
+{
+  "test_held_out": {
+    "episodes": 8,
+    "frames": 2172,
+    "failure_rate": 0.1639,
+    "forecast_positive_rate_k": 0.3034,
+    "frames_with_miss": 0.1598,
+    "frames_with_phantom": 0.0055,
+    "zone_occupied": 0.4871,
+    "speed_p10_50_90": [
+      0.2,
+      6.8,
+      14.0
+    ],
+    "failures_involving_hazard": 0.2949,
+    "hazard_visible_frames": 0.4222,
+    "end_reasons": {
+      "horizon": 6,
+      "wreck": 2
+    },
+    "hazards": {
+      "ped_stepout (not placed)": 1,
+      "ped_stepout": 12,
+      "stalled_car": 1,
+      "stalled_car bend": 2
+    },
+    "failure_rate_by_condition": {
+      "clear": [
+        0.0524,
+        420
+      ],
+      "fog high": [
+        0.1235,
+        162
+      ],
+      "fog low": [
+        0.0182,
+        110
+      ],
+      "fog+glare high": [
+        0.3667,
+        300
+      ],
+      "fog+glare low": [
+        0.0952,
+        189
+      ],
+      "glare high": [
+        0.2767,
+        600
+      ],
+      "glare low": [
+        0.0879,
+        91
+      ],
+      "night+rain high": [
+        0.0225,
+        178
+      ],
+      "rain high": [
+        0.0492,
+        122
+      ]
+    }
+  },
+  "train": {
+    "episodes": 15,
+    "frames": 4072,
+    "failure_rate": 0.0607,
+    "forecast_positive_rate_k": 0.1208,
+    "frames_with_miss": 0.0594,
+    "frames_with_phantom": 0.0015,
+    "zone_occupied": 0.3978,
+    "speed_p10_50_90": [
+      0.2,
+      6.4,
+      11.8
+    ],
+    "failures_involving_hazard": 0.1093,
+    "hazard_visible_frames": 0.3342,
+    "end_reasons": {
+      "horizon": 13,
+      "wreck": 2
+    },
+    "hazards": {
+      "ped_stepout": 27,
+      "stalled_car (not placed)": 2,
+      "stalled_car bend": 2
+    },
+    "failure_rate_by_condition": {
+      "blur high": [
+        0.0163,
+        367
+      ],
+      "blur low": [
+        0.0,
+        159
+      ],
+      "blur+night high": [
+        0.2517,
+        286
+      ],
+      "blur+night low": [
+        0.2857,
+        14
+      ],
+      "blur+rain high": [
+        0.1062,
+        518
+      ],
+      "blur+rain low": [
+        0.0316,
+        95
+      ],
+      "clear": [
+        0.003,
+        1642
+      ],
+      "night high": [
+        0.0645,
+        93
+      ],
+      "night low": [
+        0.0461,
+        217
+      ],
+      "rain high": [
+        0.1463,
+        499
+      ],
+      "rain low": [
+        0.0714,
+        182
+      ]
+    }
+  },
+  "gate1": {
+    "overall_failure_rate": 0.0966,
+    "in_band": true,
+    "every_split_in_band": true,
+    "clear_weather_failures_present": false
+  }
+}

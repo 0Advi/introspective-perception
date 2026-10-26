@@ -1,0 +1,571 @@
+{
+  "description": "level -> raw severity per effect; target relative recall = 1 - drop * level",
+  "drop": 0.7,
+  "range_m": 50.0,
+  "detector": "yolov8n.pt conf>=0.25, IoU>=0.5",
+  "calibration_seeds": [
+    900,
+    901,
+    902,
+    903,
+    904,
+    905,
+    906,
+    907
+  ],
+  "context": {
+    "sun_uv": [
+      0.55,
+      0.45
+    ],
+    "angle_deg": 0.0
+  },
+  "clear": {
+    "recall": 0.804,
+    "failure_rate": 0.0022,
+    "n_objects": 1638,
+    "zone_occupancy": 0.3445,
+    "ego_speed_p10_50_90": [
+      0.1,
+      6.1,
+      12.9
+    ]
+  },
+  "effects": {
+    "fog": {
+      "level": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "severity": [
+        0.0,
+        0.3033,
+        0.5041,
+        0.5739,
+        0.6253,
+        0.6658,
+        0.7083,
+        0.7625,
+        0.813,
+        0.8549,
+        0.8968
+      ],
+      "target_reached": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "rain": {
+      "level": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "severity": [
+        0.0,
+        0.1552,
+        0.2514,
+        0.3525,
+        0.4397,
+        0.5068,
+        0.5595,
+        0.6153,
+        0.6817,
+        0.7502,
+        0.8276
+      ],
+      "target_reached": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "night": {
+      "level": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "severity": [
+        0.0,
+        0.3176,
+        0.4009,
+        0.4361,
+        0.4713,
+        0.5061,
+        0.5391,
+        0.5722,
+        0.6094,
+        0.6693,
+        0.7499
+      ],
+      "target_reached": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "glare": {
+      "level": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "severity": [
+        0.0,
+        0.4017,
+        0.519,
+        0.5971,
+        0.6612,
+        0.7279,
+        0.7993,
+        0.8643,
+        0.9264,
+        0.9852,
+        1.0
+      ],
+      "target_reached": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    "blur": {
+      "level": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "severity": [
+        0.0,
+        0.1904,
+        0.2502,
+        0.3057,
+        0.3555,
+        0.4078,
+        0.4798,
+        0.5754,
+        0.6635,
+        0.7848,
+        0.936
+      ],
+      "target_reached": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "sweeps": {
+    "fog": {
+      "severity": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "relative_recall": [
+        1.0,
+        0.9651,
+        0.9499,
+        0.9309,
+        0.9036,
+        0.8641,
+        0.7639,
+        0.5907,
+        0.4617,
+        0.2946,
+        0.1678
+      ],
+      "failure_rate": [
+        0.0022,
+        0.0067,
+        0.0134,
+        0.0157,
+        0.0201,
+        0.0224,
+        0.0201,
+        0.0268,
+        0.0582,
+        0.0671,
+        0.0783
+      ]
+    },
+    "rain": {
+      "severity": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "relative_recall": [
+        1.0,
+        0.9681,
+        0.899,
+        0.8231,
+        0.7601,
+        0.6591,
+        0.5262,
+        0.4207,
+        0.3197,
+        0.2483,
+        0.1739
+      ],
+      "failure_rate": [
+        0.0022,
+        0.0045,
+        0.0089,
+        0.0268,
+        0.0268,
+        0.0224,
+        0.0492,
+        0.0649,
+        0.0716,
+        0.0828,
+        0.094
+      ]
+    },
+    "night": {
+      "severity": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "relative_recall": [
+        1.0,
+        0.9977,
+        0.9833,
+        0.9446,
+        0.8618,
+        0.6629,
+        0.451,
+        0.3341,
+        0.2658,
+        0.2073,
+        0.167
+      ],
+      "failure_rate": [
+        0.0022,
+        0.0067,
+        0.0089,
+        0.0134,
+        0.0246,
+        0.0425,
+        0.0694,
+        0.1141,
+        0.132,
+        0.1432,
+        0.1521
+      ]
+    },
+    "glare": {
+      "severity": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "relative_recall": [
+        1.0,
+        0.978,
+        0.9643,
+        0.9544,
+        0.9309,
+        0.877,
+        0.7874,
+        0.6773,
+        0.5793,
+        0.4715,
+        0.3523
+      ],
+      "failure_rate": [
+        0.0022,
+        0.0067,
+        0.0089,
+        0.0157,
+        0.0157,
+        0.0291,
+        0.0358,
+        0.0582,
+        0.0805,
+        0.0962,
+        0.1588
+      ]
+    },
+    "blur": {
+      "severity": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "relative_recall": [
+        1.0,
+        1.0076,
+        0.9226,
+        0.798,
+        0.6576,
+        0.5604,
+        0.4935,
+        0.4093,
+        0.3629,
+        0.3128,
+        0.2771
+      ],
+      "failure_rate": [
+        0.0022,
+        0.0045,
+        0.0089,
+        0.0112,
+        0.0268,
+        0.0336,
+        0.038,
+        0.0447,
+        0.0515,
+        0.0515,
+        0.0626
+      ]
+    }
+  },
+  "validation": {
+    "seeds": [
+      908,
+      909,
+      910,
+      911
+    ],
+    "clear": {
+      "recall": 0.9027,
+      "failure_rate": 0.005,
+      "n_objects": 699
+    },
+    "fog": {
+      "0.25": {
+        "target_rel_recall": 0.825,
+        "rel_recall": 0.8177,
+        "failure_rate": 0.005
+      },
+      "0.5": {
+        "target_rel_recall": 0.65,
+        "rel_recall": 0.6038,
+        "failure_rate": 0.005
+      },
+      "0.75": {
+        "target_rel_recall": 0.475,
+        "rel_recall": 0.3708,
+        "failure_rate": 0.0249
+      },
+      "1.0": {
+        "target_rel_recall": 0.3,
+        "rel_recall": 0.2013,
+        "failure_rate": 0.0348
+      }
+    },
+    "rain": {
+      "0.25": {
+        "target_rel_recall": 0.825,
+        "rel_recall": 0.8067,
+        "failure_rate": 0.005
+      },
+      "0.5": {
+        "target_rel_recall": 0.65,
+        "rel_recall": 0.5975,
+        "failure_rate": 0.01
+      },
+      "0.75": {
+        "target_rel_recall": 0.475,
+        "rel_recall": 0.3693,
+        "failure_rate": 0.0249
+      },
+      "1.0": {
+        "target_rel_recall": 0.3,
+        "rel_recall": 0.2155,
+        "failure_rate": 0.0348
+      }
+    },
+    "night": {
+      "0.25": {
+        "target_rel_recall": 0.825,
+        "rel_recall": 0.794,
+        "failure_rate": 0.0249
+      },
+      "0.5": {
+        "target_rel_recall": 0.65,
+        "rel_recall": 0.5563,
+        "failure_rate": 0.0547
+      },
+      "0.75": {
+        "target_rel_recall": 0.475,
+        "rel_recall": 0.2536,
+        "failure_rate": 0.1095
+      },
+      "1.0": {
+        "target_rel_recall": 0.3,
+        "rel_recall": 0.1014,
+        "failure_rate": 0.1692
+      }
+    },
+    "glare": {
+      "0.25": {
+        "target_rel_recall": 0.825,
+        "rel_recall": 0.8098,
+        "failure_rate": 0.01
+      },
+      "0.5": {
+        "target_rel_recall": 0.65,
+        "rel_recall": 0.599,
+        "failure_rate": 0.0299
+      },
+      "0.75": {
+        "target_rel_recall": 0.475,
+        "rel_recall": 0.458,
+        "failure_rate": 0.0398
+      },
+      "1.0": {
+        "target_rel_recall": 0.3,
+        "rel_recall": 0.3391,
+        "failure_rate": 0.0896
+      }
+    },
+    "blur": {
+      "0.25": {
+        "target_rel_recall": 0.825,
+        "rel_recall": 0.664,
+        "failure_rate": 0.01
+      },
+      "0.5": {
+        "target_rel_recall": 0.65,
+        "rel_recall": 0.4754,
+        "failure_rate": 0.01
+      },
+      "0.75": {
+        "target_rel_recall": 0.475,
+        "rel_recall": 0.3328,
+        "failure_rate": 0.0249
+      },
+      "1.0": {
+        "target_rel_recall": 0.3,
+        "rel_recall": 0.1997,
+        "failure_rate": 0.0597
+      }
+    }
+  }
+}

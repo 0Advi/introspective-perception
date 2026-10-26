@@ -1,0 +1,306 @@
+{
+  "test_held_out": {
+    "episodes": 30,
+    "frames": 7911,
+    "failure_rate": 0.1226,
+    "forecast_positive_rate_k": 0.2136,
+    "frames_with_miss": 0.1207,
+    "frames_with_phantom": 0.0027,
+    "zone_occupied": 0.4342,
+    "speed_p10_50_90": [
+      0.6,
+      7.1,
+      11.9
+    ],
+    "failures_involving_hazard": 0.2887,
+    "hazard_visible_frames": 0.3914,
+    "end_reasons": {
+      "horizon": 23,
+      "wreck": 7
+    },
+    "hazards": {
+      "occluded_stepout (not placed)": 15,
+      "occluded_stepout": 11,
+      "ped_stepout (not placed)": 2,
+      "ped_stepout": 54,
+      "stalled_car (not placed)": 4,
+      "stalled_car": 2,
+      "stalled_car bend": 6
+    },
+    "failure_rate_by_condition": {
+      "clear": [
+        0.0361,
+        1829
+      ],
+      "fog high": [
+        0.0932,
+        1255
+      ],
+      "fog low": [
+        0.0749,
+        788
+      ],
+      "fog+glare high": [
+        0.2941,
+        578
+      ],
+      "fog+glare low": [
+        0.0524,
+        477
+      ],
+      "glare high": [
+        0.1491,
+        1227
+      ],
+      "glare low": [
+        0.0314,
+        636
+      ],
+      "night high": [
+        0.0172,
+        232
+      ],
+      "night low": [
+        0.0,
+        42
+      ],
+      "night+rain high": [
+        0.4554,
+        538
+      ],
+      "night+rain low": [
+        0.0,
+        22
+      ],
+      "rain high": [
+        0.2822,
+        287
+      ]
+    }
+  },
+  "test_in_distribution": {
+    "episodes": 20,
+    "frames": 5926,
+    "failure_rate": 0.1183,
+    "forecast_positive_rate_k": 0.2172,
+    "frames_with_miss": 0.1154,
+    "frames_with_phantom": 0.0042,
+    "zone_occupied": 0.4966,
+    "speed_p10_50_90": [
+      0.2,
+      6.6,
+      11.7
+    ],
+    "failures_involving_hazard": 0.0827,
+    "hazard_visible_frames": 0.4155,
+    "end_reasons": {
+      "horizon": 19,
+      "wreck": 1
+    },
+    "hazards": {
+      "occluded_stepout (not placed)": 8,
+      "occluded_stepout": 7,
+      "ped_stepout (not placed)": 1,
+      "ped_stepout": 34,
+      "stalled_car": 2,
+      "stalled_car bend": 6
+    },
+    "failure_rate_by_condition": {
+      "blur high": [
+        0.3179,
+        1057
+      ],
+      "blur low": [
+        0.1826,
+        115
+      ],
+      "blur+night high": [
+        0.4818,
+        137
+      ],
+      "blur+night low": [
+        0.0614,
+        293
+      ],
+      "blur+rain high": [
+        0.1562,
+        352
+      ],
+      "blur+rain low": [
+        0.0,
+        40
+      ],
+      "clear": [
+        0.0138,
+        2392
+      ],
+      "night high": [
+        0.1481,
+        216
+      ],
+      "night low": [
+        0.0121,
+        663
+      ],
+      "rain high": [
+        0.2306,
+        477
+      ],
+      "rain low": [
+        0.1196,
+        184
+      ]
+    }
+  },
+  "train": {
+    "episodes": 120,
+    "frames": 31282,
+    "failure_rate": 0.1124,
+    "forecast_positive_rate_k": 0.1896,
+    "frames_with_miss": 0.1111,
+    "frames_with_phantom": 0.0015,
+    "zone_occupied": 0.4305,
+    "speed_p10_50_90": [
+      0.2,
+      7.0,
+      12.2
+    ],
+    "failures_involving_hazard": 0.1721,
+    "hazard_visible_frames": 0.431,
+    "end_reasons": {
+      "horizon": 85,
+      "wreck": 35
+    },
+    "hazards": {
+      "occluded_stepout (not placed)": 90,
+      "occluded_stepout": 41,
+      "ped_stepout (not placed)": 2,
+      "ped_stepout": 207,
+      "stalled_car (not placed)": 10,
+      "stalled_car": 12,
+      "stalled_car bend": 24
+    },
+    "failure_rate_by_condition": {
+      "blur high": [
+        0.1102,
+        4738
+      ],
+      "blur low": [
+        0.0437,
+        2244
+      ],
+      "blur+night high": [
+        0.3071,
+        1957
+      ],
+      "blur+night low": [
+        0.2149,
+        549
+      ],
+      "blur+rain high": [
+        0.2176,
+        3268
+      ],
+      "blur+rain low": [
+        0.0632,
+        253
+      ],
+      "clear": [
+        0.0168,
+        9868
+      ],
+      "night high": [
+        0.2154,
+        2544
+      ],
+      "night low": [
+        0.084,
+        1464
+      ],
+      "rain high": [
+        0.1567,
+        2795
+      ],
+      "rain low": [
+        0.1086,
+        1602
+      ]
+    }
+  },
+  "val": {
+    "episodes": 25,
+    "frames": 6619,
+    "failure_rate": 0.0494,
+    "forecast_positive_rate_k": 0.1065,
+    "frames_with_miss": 0.0483,
+    "frames_with_phantom": 0.0011,
+    "zone_occupied": 0.4233,
+    "speed_p10_50_90": [
+      0.0,
+      6.8,
+      12.1
+    ],
+    "failures_involving_hazard": 0.2599,
+    "hazard_visible_frames": 0.3989,
+    "end_reasons": {
+      "horizon": 19,
+      "wreck": 6
+    },
+    "hazards": {
+      "occluded_stepout (not placed)": 17,
+      "occluded_stepout": 10,
+      "ped_stepout": 48,
+      "stalled_car (not placed)": 1,
+      "stalled_car": 1,
+      "stalled_car bend": 8
+    },
+    "failure_rate_by_condition": {
+      "blur high": [
+        0.1234,
+        713
+      ],
+      "blur low": [
+        0.0237,
+        634
+      ],
+      "blur+night high": [
+        0.0463,
+        410
+      ],
+      "blur+night low": [
+        0.0,
+        15
+      ],
+      "blur+rain high": [
+        0.1898,
+        764
+      ],
+      "blur+rain low": [
+        0.0,
+        34
+      ],
+      "clear": [
+        0.0087,
+        2765
+      ],
+      "night high": [
+        0.0163,
+        491
+      ],
+      "night low": [
+        0.0,
+        277
+      ],
+      "rain low": [
+        0.0543,
+        516
+      ]
+    }
+  },
+  "gate1": {
+    "overall_failure_rate": 0.1066,
+    "in_band": true,
+    "every_split_in_band": false,
+    "clear_weather_failures_present": false
+  }
+}

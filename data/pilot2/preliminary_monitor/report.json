@@ -1,0 +1,156 @@
+{
+  "note": "PRELIMINARY: 15+6 pilot episodes, cheap signals only (no MC dropout / ensembles / Mahalanobis yet)",
+  "k": 5,
+  "window": 8,
+  "features": [
+    "n_det",
+    "n_uncertain",
+    "max_conf",
+    "mean_conf",
+    "top3_conf",
+    "conf_entropy",
+    "centre_max_conf",
+    "brightness",
+    "contrast",
+    "log_sharpness",
+    "saturated_frac",
+    "dark_frac",
+    "speed"
+  ],
+  "detector_only": [
+    "n_det",
+    "n_uncertain",
+    "max_conf",
+    "mean_conf",
+    "top3_conf",
+    "conf_entropy",
+    "centre_max_conf",
+    "speed"
+  ],
+  "train": {
+    "maps": 10,
+    "frames": 2562,
+    "positive_rate": 0.142
+  },
+  "tests": {
+    "in_distribution": {
+      "maps": 5,
+      "frames": 1499,
+      "positive_rate": 0.264
+    },
+    "held_out_weather": {
+      "maps": 6,
+      "frames": 1463,
+      "positive_rate": 0.258
+    }
+  },
+  "results": {
+    "baseline: 1 - max confidence": {
+      "in_distribution": {
+        "AUROC": 0.627,
+        "AUPRC": 0.318,
+        "positive_rate": 0.264,
+        "onsets_warned": 0.353,
+        "mean_lead_frames": 5.24
+      },
+      "held_out_weather": {
+        "AUROC": 0.638,
+        "AUPRC": 0.329,
+        "positive_rate": 0.258,
+        "onsets_warned": 0.385,
+        "mean_lead_frames": 3.92
+      }
+    },
+    "single-frame (logistic), all signals": {
+      "in_distribution": {
+        "AUROC": 0.475,
+        "AUPRC": 0.317,
+        "positive_rate": 0.264,
+        "onsets_warned": 0.588,
+        "mean_lead_frames": 6.29
+      },
+      "held_out_weather": {
+        "AUROC": 0.427,
+        "AUPRC": 0.262,
+        "positive_rate": 0.258,
+        "onsets_warned": 0.077,
+        "mean_lead_frames": 1.23
+      }
+    },
+    "temporal (GRU, 8 frames), all signals": {
+      "in_distribution": {
+        "AUROC": 0.624,
+        "AUPRC": 0.324,
+        "positive_rate": 0.264,
+        "onsets_warned": 0.647,
+        "mean_lead_frames": 9.35
+      },
+      "held_out_weather": {
+        "AUROC": 0.585,
+        "AUPRC": 0.304,
+        "positive_rate": 0.258,
+        "onsets_warned": 0.962,
+        "mean_lead_frames": 18.85
+      }
+    },
+    "single-frame (logistic), detector signals only": {
+      "in_distribution": {
+        "AUROC": 0.43,
+        "AUPRC": 0.257,
+        "positive_rate": 0.264,
+        "onsets_warned": 0.118,
+        "mean_lead_frames": 0.41
+      },
+      "held_out_weather": {
+        "AUROC": 0.614,
+        "AUPRC": 0.326,
+        "positive_rate": 0.258,
+        "onsets_warned": 0.423,
+        "mean_lead_frames": 2.38
+      }
+    },
+    "temporal (GRU, 8 frames), detector signals only": {
+      "in_distribution": {
+        "AUROC": 0.486,
+        "AUPRC": 0.256,
+        "positive_rate": 0.264,
+        "onsets_warned": 0.353,
+        "mean_lead_frames": 1.59
+      },
+      "held_out_weather": {
+        "AUROC": 0.69,
+        "AUPRC": 0.408,
+        "positive_rate": 0.258,
+        "onsets_warned": 0.538,
+        "mean_lead_frames": 4.65
+      }
+    }
+  },
+  "logistic_coefficients": {
+    "all signals": {
+      "n_det": 0.38600000739097595,
+      "n_uncertain": 0.5070000290870667,
+      "max_conf": 0.30399999022483826,
+      "mean_conf": 0.17800000309944153,
+      "top3_conf": -1.0779999494552612,
+      "conf_entropy": 0.6790000200271606,
+      "centre_max_conf": -0.1599999964237213,
+      "brightness": -0.9319999814033508,
+      "contrast": 0.45500001311302185,
+      "log_sharpness": -1.25,
+      "saturated_frac": -0.18799999356269836,
+      "dark_frac": -0.15000000596046448,
+      "speed": 1.253999948501587
+    },
+    "detector signals only": {
+      "n_det": 0.035999998450279236,
+      "n_uncertain": 0.4059999883174896,
+      "max_conf": 0.07900000363588333,
+      "mean_conf": 0.574999988079071,
+      "top3_conf": -1.5820000171661377,
+      "conf_entropy": 0.9330000281333923,
+      "centre_max_conf": 0.05299999937415123,
+      "speed": 1.0180000066757202
+    }
+  }
+}

@@ -1,0 +1,366 @@
+objc[34799]: Class SDLApplication is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4890) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad2c8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDLAppDelegate is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d48e0) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad318). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDLTranslatorResponder is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4958) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad390). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDLMessageBoxPresenter is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4980) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad3b8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDL_cocoametalview is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d49d0) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad408). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDLOpenGLContext is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4a20) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad458). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDL_ShapeData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4a98) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad4d0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDL_CocoaClosure is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4ae8) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad520). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDL_VideoData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4b38) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad570). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDL_WindowData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4b88) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad5c0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDLWindow is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4bb0) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad5e8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class Cocoa_WindowListener is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4bd8) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad610). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDLView is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4c50) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad688). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class METAL_RenderData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4cc8) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad700). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class METAL_TextureData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4d18) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad750). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDL_RumbleMotor is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4d40) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad778). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[34799]: Class SDL_RumbleContext is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1110d4d90) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118fad7c8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+train: 120 episodes requested, 0 already on disk
+  [1/120] seed 0: 300 frames, horizon  (8.0 fps, ~74 min left)
+  [2/120] seed 1: 268 frames, wreck:vehicle@267  (10.1 fps, ~58 min left)
+  [3/120] seed 2: 300 frames, horizon  (10.2 fps, ~58 min left)
+  [4/120] seed 3: 100 frames, wreck:vehicle@99  (9.9 fps, ~59 min left)
+  [5/120] seed 4: 94 frames, wreck:vehicle@93  (9.8 fps, ~58 min left)
+  [6/120] seed 5: 300 frames, horizon  (10.2 fps, ~56 min left)
+  [7/120] seed 6: 300 frames, horizon  (9.7 fps, ~58 min left)
+  [8/120] seed 7: 300 frames, horizon  (9.8 fps, ~57 min left)
+  [9/120] seed 8: 300 frames, horizon  (9.7 fps, ~57 min left)
+  [10/120] seed 9: 300 frames, horizon  (9.5 fps, ~58 min left)
+  [11/120] seed 10: 300 frames, horizon  (9.7 fps, ~56 min left)
+  [12/120] seed 11: 300 frames, horizon  (9.4 fps, ~58 min left)
+  [13/120] seed 12: 299 frames, wreck:vehicle@298  (9.2 fps, ~58 min left)
+  [14/120] seed 13: 300 frames, horizon  (9.0 fps, ~59 min left)
+  [15/120] seed 14: 300 frames, horizon  (9.1 fps, ~58 min left)
+  [16/120] seed 15: 300 frames, horizon  (9.3 fps, ~56 min left)
+  [17/120] seed 16: 300 frames, horizon  (9.3 fps, ~56 min left)
+  [18/120] seed 17: 300 frames, horizon  (9.4 fps, ~54 min left)
+  [19/120] seed 18: 300 frames, horizon  (9.5 fps, ~53 min left)
+  [20/120] seed 19: 83 frames, wreck:vehicle@82  (9.5 fps, ~53 min left)
+  [21/120] seed 20: 260 frames, wreck:vehicle@259  (9.5 fps, ~52 min left)
+  [22/120] seed 21: 300 frames, horizon  (9.4 fps, ~52 min left)
+  [23/120] seed 22: 300 frames, horizon  (9.5 fps, ~51 min left)
+  [24/120] seed 23: 247 frames, wreck:human@246  (9.5 fps, ~50 min left)
+  [25/120] seed 24: 300 frames, horizon  (9.6 fps, ~50 min left)
+  [26/120] seed 25: 300 frames, horizon  (9.6 fps, ~49 min left)
+  [27/120] seed 26: 300 frames, horizon  (9.6 fps, ~48 min left)
+  [28/120] seed 27: 300 frames, horizon  (9.6 fps, ~48 min left)
+  [29/120] seed 28: 156 frames, wreck:vehicle@155  (9.6 fps, ~47 min left)
+  [30/120] seed 29: 300 frames, horizon  (9.6 fps, ~47 min left)
+  [31/120] seed 30: 300 frames, horizon  (9.6 fps, ~46 min left)
+  [32/120] seed 31: 300 frames, horizon  (9.6 fps, ~46 min left)
+  [33/120] seed 32: 300 frames, horizon  (9.6 fps, ~45 min left)
+  [34/120] seed 33: 300 frames, horizon  (9.6 fps, ~45 min left)
+  [35/120] seed 34: 300 frames, horizon  (9.7 fps, ~44 min left)
+  [36/120] seed 35: 300 frames, horizon  (9.6 fps, ~44 min left)
+  [37/120] seed 36: 75 frames, wreck:human@74  (9.6 fps, ~43 min left)
+  [38/120] seed 37: 300 frames, horizon  (9.6 fps, ~42 min left)
+  [39/120] seed 38: 300 frames, horizon  (9.6 fps, ~42 min left)
+  [40/120] seed 39: 300 frames, horizon  (9.6 fps, ~42 min left)
+  [41/120] seed 40: 204 frames, wreck:vehicle@203  (9.6 fps, ~41 min left)
+  [42/120] seed 41: 182 frames, wreck:human@181  (9.7 fps, ~40 min left)
+  [43/120] seed 42: 300 frames, horizon  (9.7 fps, ~40 min left)
+  [44/120] seed 43: 77 frames, wreck:vehicle@76  (9.7 fps, ~39 min left)
+  [45/120] seed 44: 300 frames, horizon  (9.4 fps, ~40 min left)
+  [46/120] seed 45: 136 frames, wreck:vehicle@135  (9.4 fps, ~39 min left)
+  [47/120] seed 46: 300 frames, horizon  (9.4 fps, ~39 min left)
+  [48/120] seed 47: 194 frames, wreck:vehicle@193  (9.4 fps, ~38 min left)
+  [49/120] seed 48: 121 frames, wreck:human@120  (9.4 fps, ~38 min left)
+  [50/120] seed 49: 194 frames, wreck:vehicle@193  (9.4 fps, ~37 min left)
+  [51/120] seed 50: 300 frames, horizon  (9.4 fps, ~37 min left)
+  [52/120] seed 51: 198 frames, wreck:human@197  (9.4 fps, ~36 min left)
+  [53/120] seed 52: 300 frames, horizon  (9.4 fps, ~36 min left)
+  [54/120] seed 53: 71 frames, wreck:human@70  (9.4 fps, ~35 min left)
+  [55/120] seed 54: 300 frames, horizon  (9.4 fps, ~34 min left)
+  [56/120] seed 55: 97 frames, wreck:human@96  (9.4 fps, ~34 min left)
+  [57/120] seed 56: 300 frames, horizon  (9.4 fps, ~33 min left)
+  [58/120] seed 57: 300 frames, horizon  (9.4 fps, ~33 min left)
+  [59/120] seed 58: 300 frames, horizon  (9.4 fps, ~33 min left)
+  [60/120] seed 59: 260 frames, wreck:vehicle@259  (9.3 fps, ~32 min left)
+  [61/120] seed 60: 300 frames, horizon  (9.3 fps, ~32 min left)
+  [62/120] seed 61: 300 frames, horizon  (9.4 fps, ~31 min left)
+  [63/120] seed 62: 123 frames, wreck:vehicle@122  (9.4 fps, ~30 min left)
+  [64/120] seed 63: 300 frames, horizon  (9.4 fps, ~30 min left)
+  [65/120] seed 64: 300 frames, horizon  (9.4 fps, ~29 min left)
+  [66/120] seed 65: 296 frames, wreck:vehicle@295  (9.4 fps, ~29 min left)
+  [67/120] seed 66: 174 frames, wreck:vehicle@173  (9.4 fps, ~28 min left)
+  [68/120] seed 67: 300 frames, horizon  (9.4 fps, ~28 min left)
+  [69/120] seed 68: 300 frames, horizon  (9.4 fps, ~27 min left)
+  [70/120] seed 69: 300 frames, horizon  (9.4 fps, ~27 min left)
+  [71/120] seed 70: 300 frames, horizon  (9.4 fps, ~26 min left)
+  [72/120] seed 71: 300 frames, horizon  (9.4 fps, ~26 min left)
+  [73/120] seed 72: 241 frames, wreck:vehicle@240  (9.4 fps, ~25 min left)
+  [74/120] seed 73: 300 frames, horizon  (9.4 fps, ~24 min left)
+  [75/120] seed 74: 300 frames, horizon  (9.4 fps, ~24 min left)
+  [76/120] seed 75: 300 frames, horizon  (9.4 fps, ~23 min left)
+  [77/120] seed 76: 300 frames, horizon  (9.4 fps, ~23 min left)
+  [78/120] seed 77: 300 frames, horizon  (9.4 fps, ~22 min left)
+  [79/120] seed 78: 300 frames, horizon  (9.5 fps, ~22 min left)
+  [80/120] seed 79: 300 frames, horizon  (9.5 fps, ~21 min left)
+  [81/120] seed 80: 300 frames, horizon  (9.5 fps, ~21 min left)
+  [82/120] seed 81: 300 frames, horizon  (9.5 fps, ~20 min left)
+  [83/120] seed 82: 300 frames, horizon  (9.5 fps, ~19 min left)
+  [84/120] seed 83: 300 frames, horizon  (9.5 fps, ~19 min left)
+  [85/120] seed 84: 74 frames, wreck:vehicle@73  (9.5 fps, ~18 min left)
+  [86/120] seed 85: 300 frames, horizon  (9.5 fps, ~18 min left)
+  [87/120] seed 86: 76 frames, wreck:human@75  (9.5 fps, ~17 min left)
+  [88/120] seed 87: 300 frames, horizon  (9.5 fps, ~17 min left)
+  [89/120] seed 88: 279 frames, wreck:vehicle@278  (9.5 fps, ~16 min left)
+  [90/120] seed 89: 300 frames, horizon  (9.5 fps, ~16 min left)
+  [91/120] seed 90: 300 frames, horizon  (9.5 fps, ~15 min left)
+  [92/120] seed 91: 262 frames, wreck:human@261  (9.5 fps, ~15 min left)
+  [93/120] seed 92: 216 frames, wreck:vehicle@215  (9.5 fps, ~14 min left)
+  [94/120] seed 93: 300 frames, horizon  (9.5 fps, ~14 min left)
+  [95/120] seed 94: 202 frames, wreck:vehicle@201  (9.5 fps, ~13 min left)
+  [96/120] seed 95: 76 frames, wreck:human@75  (9.5 fps, ~13 min left)
+  [97/120] seed 96: 300 frames, horizon  (9.5 fps, ~12 min left)
+  [98/120] seed 97: 100 frames, wreck:vehicle@99  (9.5 fps, ~12 min left)
+  [99/120] seed 98: 300 frames, horizon  (9.6 fps, ~11 min left)
+  [100/120] seed 99: 300 frames, horizon  (9.6 fps, ~10 min left)
+  [101/120] seed 100: 300 frames, horizon  (9.6 fps, ~10 min left)
+  [102/120] seed 101: 300 frames, horizon  (9.6 fps, ~9 min left)
+  [103/120] seed 102: 300 frames, horizon  (9.6 fps, ~9 min left)
+  [104/120] seed 103: 300 frames, horizon  (9.6 fps, ~8 min left)
+  [105/120] seed 104: 300 frames, horizon  (9.6 fps, ~8 min left)
+  [106/120] seed 105: 71 frames, wreck:human@70  (9.6 fps, ~7 min left)
+  [107/120] seed 106: 300 frames, horizon  (9.6 fps, ~7 min left)
+  [108/120] seed 107: 300 frames, horizon  (9.6 fps, ~6 min left)
+  [109/120] seed 108: 300 frames, horizon  (9.6 fps, ~6 min left)
+  [110/120] seed 109: 300 frames, horizon  (9.7 fps, ~5 min left)
+  [111/120] seed 110: 193 frames, wreck:vehicle@192  (9.7 fps, ~5 min left)
+  [112/120] seed 111: 300 frames, horizon  (9.7 fps, ~4 min left)
+  [113/120] seed 112: 300 frames, horizon  (9.7 fps, ~4 min left)
+  [114/120] seed 113: 300 frames, horizon  (9.7 fps, ~3 min left)
+  [115/120] seed 114: 300 frames, horizon  (9.7 fps, ~3 min left)
+  [116/120] seed 115: 300 frames, horizon  (9.7 fps, ~2 min left)
+  [117/120] seed 116: 300 frames, horizon  (9.7 fps, ~2 min left)
+  [118/120] seed 117: 83 frames, wreck:vehicle@82  (9.7 fps, ~1 min left)
+  [119/120] seed 118: 300 frames, horizon  (9.7 fps, ~1 min left)
+  [120/120] seed 119: 300 frames, horizon  (9.7 fps, ~0 min left)
+objc[45431]: Class SDLApplication is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170890) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f592c8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDLAppDelegate is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1111708e0) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f59318). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDLTranslatorResponder is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170958) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f59390). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDLMessageBoxPresenter is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170980) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f593b8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDL_cocoametalview is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x1111709d0) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f59408). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDLOpenGLContext is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170a20) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f59458). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDL_ShapeData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170a98) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f594d0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDL_CocoaClosure is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170ae8) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f59520). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDL_VideoData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170b38) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f59570). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDL_WindowData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170b88) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f595c0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDLWindow is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170bb0) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f595e8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class Cocoa_WindowListener is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170bd8) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f59610). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDLView is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170c50) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f59688). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class METAL_RenderData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170cc8) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f59700). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class METAL_TextureData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170d18) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f59750). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDL_RumbleMotor is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170d40) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f59778). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[45431]: Class SDL_RumbleContext is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x111170d90) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x118f597c8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+val: 25 episodes requested, 0 already on disk
+  [1/25] seed 600: 300 frames, horizon  (7.3 fps, ~17 min left)
+  [2/25] seed 601: 300 frames, horizon  (8.4 fps, ~14 min left)
+  [3/25] seed 602: 300 frames, horizon  (9.4 fps, ~12 min left)
+  [4/25] seed 603: 72 frames, wreck:human@71  (9.3 fps, ~11 min left)
+  [5/25] seed 604: 300 frames, horizon  (9.4 fps, ~11 min left)
+  [6/25] seed 605: 300 frames, horizon  (9.4 fps, ~10 min left)
+  [7/25] seed 606: 70 frames, wreck:vehicle@69  (9.4 fps, ~10 min left)
+  [8/25] seed 607: 272 frames, wreck:human@271  (9.8 fps, ~9 min left)
+  [9/25] seed 608: 300 frames, horizon  (9.9 fps, ~8 min left)
+  [10/25] seed 609: 300 frames, horizon  (9.7 fps, ~8 min left)
+  [11/25] seed 610: 300 frames, horizon  (10.0 fps, ~7 min left)
+  [12/25] seed 611: 300 frames, horizon  (10.1 fps, ~6 min left)
+  [13/25] seed 612: 300 frames, horizon  (10.3 fps, ~6 min left)
+  [14/25] seed 613: 300 frames, horizon  (10.4 fps, ~5 min left)
+  [15/25] seed 614: 76 frames, wreck:vehicle@75  (10.3 fps, ~5 min left)
+  [16/25] seed 615: 300 frames, horizon  (10.3 fps, ~4 min left)
+  [17/25] seed 616: 300 frames, horizon  (10.3 fps, ~4 min left)
+  [18/25] seed 617: 167 frames, wreck:human@166  (10.3 fps, ~3 min left)
+  [19/25] seed 618: 262 frames, wreck:vehicle@261  (10.3 fps, ~3 min left)
+  [20/25] seed 619: 300 frames, horizon  (10.3 fps, ~2 min left)
+  [21/25] seed 620: 300 frames, horizon  (10.4 fps, ~2 min left)
+  [22/25] seed 621: 300 frames, horizon  (10.4 fps, ~1 min left)
+  [23/25] seed 622: 300 frames, horizon  (10.4 fps, ~1 min left)
+  [24/25] seed 623: 300 frames, horizon  (10.5 fps, ~0 min left)
+  [25/25] seed 624: 300 frames, horizon  (10.4 fps, ~0 min left)
+objc[47316]: Class SDLApplication is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14890) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd2c8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDLAppDelegate is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a148e0) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd318). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDLTranslatorResponder is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14958) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd390). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDLMessageBoxPresenter is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14980) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd3b8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDL_cocoametalview is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a149d0) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd408). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDLOpenGLContext is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14a20) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd458). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDL_ShapeData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14a98) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd4d0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDL_CocoaClosure is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14ae8) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd520). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDL_VideoData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14b38) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd570). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDL_WindowData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14b88) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd5c0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDLWindow is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14bb0) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd5e8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class Cocoa_WindowListener is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14bd8) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd610). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDLView is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14c50) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd688). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class METAL_RenderData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14cc8) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd700). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class METAL_TextureData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14d18) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd750). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDL_RumbleMotor is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14d40) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd778). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[47316]: Class SDL_RumbleContext is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x112a14d90) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x11a8bd7c8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+test_in_distribution: 20 episodes requested, 0 already on disk
+  [1/20] seed 700: 300 frames, horizon  (7.7 fps, ~12 min left)
+  [2/20] seed 701: 300 frames, horizon  (9.6 fps, ~9 min left)
+  [3/20] seed 702: 300 frames, horizon  (10.7 fps, ~8 min left)
+  [4/20] seed 703: 300 frames, horizon  (10.5 fps, ~8 min left)
+  [5/20] seed 704: 300 frames, horizon  (10.8 fps, ~7 min left)
+  [6/20] seed 705: 300 frames, horizon  (10.7 fps, ~7 min left)
+  [7/20] seed 706: 226 frames, wreck:vehicle@225  (10.6 fps, ~6 min left)
+  [8/20] seed 707: 300 frames, horizon  (10.6 fps, ~6 min left)
+  [9/20] seed 708: 300 frames, horizon  (10.7 fps, ~5 min left)
+  [10/20] seed 709: 300 frames, horizon  (10.6 fps, ~5 min left)
+  [11/20] seed 710: 300 frames, horizon  (10.4 fps, ~4 min left)
+  [12/20] seed 711: 300 frames, horizon  (10.5 fps, ~4 min left)
+  [13/20] seed 712: 300 frames, horizon  (10.7 fps, ~3 min left)
+  [14/20] seed 713: 300 frames, horizon  (10.7 fps, ~3 min left)
+  [15/20] seed 714: 300 frames, horizon  (10.8 fps, ~2 min left)
+  [16/20] seed 715: 300 frames, horizon  (10.7 fps, ~2 min left)
+  [17/20] seed 716: 300 frames, horizon  (10.7 fps, ~1 min left)
+  [18/20] seed 717: 300 frames, horizon  (10.7 fps, ~1 min left)
+  [19/20] seed 718: 300 frames, horizon  (10.8 fps, ~0 min left)
+  [20/20] seed 719: 300 frames, horizon  (10.8 fps, ~0 min left)
+objc[48945]: Class SDLApplication is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0890) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff12c8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDLAppDelegate is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e08e0) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff1318). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDLTranslatorResponder is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0958) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff1390). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDLMessageBoxPresenter is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0980) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff13b8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDL_cocoametalview is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e09d0) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff1408). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDLOpenGLContext is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0a20) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff1458). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDL_ShapeData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0a98) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff14d0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDL_CocoaClosure is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0ae8) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff1520). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDL_VideoData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0b38) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff1570). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDL_WindowData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0b88) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff15c0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDLWindow is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0bb0) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff15e8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class Cocoa_WindowListener is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0bd8) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff1610). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDLView is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0c50) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff1688). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class METAL_RenderData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0cc8) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff1700). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class METAL_TextureData is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0d18) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff1750). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDL_RumbleMotor is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0d40) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff1778). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[48945]: Class SDL_RumbleContext is implemented in both /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/cv2/.dylibs/libSDL2-2.0.0.dylib (0x10f0e0d90) and /Users/aditya/Desktop/PE3/.venv/lib/python3.11/site-packages/pygame/.dylibs/libSDL2-2.0.0.dylib (0x116ff17c8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+test_held_out: 30 episodes requested, 0 already on disk
+  [1/30] seed 700: 300 frames, horizon  (7.9 fps, ~18 min left)
+  [2/30] seed 701: 152 frames, wreck:human@151  (8.4 fps, ~17 min left)
+  [3/30] seed 702: 300 frames, horizon  (9.3 fps, ~14 min left)
+  [4/30] seed 703: 300 frames, horizon  (9.6 fps, ~14 min left)
+  [5/30] seed 704: 300 frames, horizon  (10.1 fps, ~12 min left)
+  [6/30] seed 705: 111 frames, wreck:vehicle@110  (9.9 fps, ~12 min left)
+  [7/30] seed 706: 183 frames, wreck:vehicle@182  (9.9 fps, ~12 min left)
+  [8/30] seed 707: 300 frames, horizon  (10.3 fps, ~11 min left)
+  [9/30] seed 708: 300 frames, horizon  (10.6 fps, ~10 min left)
+  [10/30] seed 709: 300 frames, horizon  (10.3 fps, ~10 min left)
+  [11/30] seed 710: 300 frames, horizon  (10.2 fps, ~9 min left)
+  [12/30] seed 711: 300 frames, horizon  (10.3 fps, ~9 min left)
+  [13/30] seed 712: 300 frames, horizon  (10.4 fps, ~8 min left)
+  [14/30] seed 713: 300 frames, horizon  (10.3 fps, ~8 min left)
+  [15/30] seed 714: 88 frames, wreck:vehicle@87  (10.3 fps, ~7 min left)
+  [16/30] seed 715: 300 frames, horizon  (10.3 fps, ~7 min left)
+  [17/30] seed 716: 300 frames, horizon  (10.3 fps, ~6 min left)
+  [18/30] seed 717: 300 frames, horizon  (10.4 fps, ~6 min left)
+  [19/30] seed 718: 300 frames, horizon  (10.5 fps, ~5 min left)
+  [20/30] seed 719: 68 frames, wreck:human@67  (10.5 fps, ~5 min left)
+  [21/30] seed 720: 110 frames, wreck:vehicle@109  (10.5 fps, ~4 min left)
+  [22/30] seed 721: 300 frames, horizon  (10.6 fps, ~4 min left)
+  [23/30] seed 722: 300 frames, horizon  (10.7 fps, ~3 min left)
+  [24/30] seed 723: 300 frames, horizon  (10.8 fps, ~3 min left)
+  [25/30] seed 724: 300 frames, horizon  (10.8 fps, ~2 min left)
+  [26/30] seed 725: 300 frames, horizon  (10.8 fps, ~2 min left)
+  [27/30] seed 726: 300 frames, horizon  (10.7 fps, ~1 min left)
+  [28/30] seed 727: 299 frames, wreck:vehicle@298  (10.7 fps, ~1 min left)
+  [29/30] seed 728: 300 frames, horizon  (10.7 fps, ~0 min left)
+  [30/30] seed 729: 300 frames, horizon  (10.7 fps, ~0 min left)
+
+== test_held_out: 30 episodes, 7911 frames
+  failure_rate                 0.1226
+  forecast_positive_rate_k     0.2136
+  frames_with_miss             0.1207
+  frames_with_phantom          0.0027
+  zone_occupied                0.4342
+  speed_p10_50_90              [0.6, 7.1, 11.9]
+  failures_involving_hazard    0.2887
+  hazard_visible_frames        0.3914
+  end_reasons                  {'horizon': 23, 'wreck': 7}
+  hazards                      {'occluded_stepout (not placed)': 15, 'occluded_stepout': 11, 'ped_stepout (not placed)': 2, 'ped_stepout': 54, 'stalled_car (not placed)': 4, 'stalled_car': 2, 'stalled_car bend': 6}
+  failure rate by condition:
+    clear                    0.036  (n=1829)
+    fog high                 0.093  (n=1255)
+    fog low                  0.075  (n=788)
+    fog+glare high           0.294  (n=578)
+    fog+glare low            0.052  (n=477)
+    glare high               0.149  (n=1227)
+    glare low                0.031  (n=636)
+    night high               0.017  (n=232)
+    night low                0.000  (n=42)
+    night+rain high          0.455  (n=538)
+    night+rain low           0.000  (n=22)
+    rain high                0.282  (n=287)
+
+== test_in_distribution: 20 episodes, 5926 frames
+  failure_rate                 0.1183
+  forecast_positive_rate_k     0.2172
+  frames_with_miss             0.1154
+  frames_with_phantom          0.0042
+  zone_occupied                0.4966
+  speed_p10_50_90              [0.2, 6.6, 11.7]
+  failures_involving_hazard    0.0827
+  hazard_visible_frames        0.4155
+  end_reasons                  {'horizon': 19, 'wreck': 1}
+  hazards                      {'occluded_stepout (not placed)': 8, 'occluded_stepout': 7, 'ped_stepout (not placed)': 1, 'ped_stepout': 34, 'stalled_car': 2, 'stalled_car bend': 6}
+  failure rate by condition:
+    blur high                0.318  (n=1057)
+    blur low                 0.183  (n=115)
+    blur+night high          0.482  (n=137)
+    blur+night low           0.061  (n=293)
+    blur+rain high           0.156  (n=352)
+    blur+rain low            0.000  (n=40)
+    clear                    0.014  (n=2392)
+    night high               0.148  (n=216)
+    night low                0.012  (n=663)
+    rain high                0.231  (n=477)
+    rain low                 0.120  (n=184)
+
+== train: 120 episodes, 31282 frames
+  failure_rate                 0.1124
+  forecast_positive_rate_k     0.1896
+  frames_with_miss             0.1111
+  frames_with_phantom          0.0015
+  zone_occupied                0.4305
+  speed_p10_50_90              [0.2, 7.0, 12.2]
+  failures_involving_hazard    0.1721
+  hazard_visible_frames        0.431
+  end_reasons                  {'horizon': 85, 'wreck': 35}
+  hazards                      {'occluded_stepout (not placed)': 90, 'occluded_stepout': 41, 'ped_stepout (not placed)': 2, 'ped_stepout': 207, 'stalled_car (not placed)': 10, 'stalled_car': 12, 'stalled_car bend': 24}
+  failure rate by condition:
+    blur high                0.110  (n=4738)
+    blur low                 0.044  (n=2244)
+    blur+night high          0.307  (n=1957)
+    blur+night low           0.215  (n=549)
+    blur+rain high           0.218  (n=3268)
+    blur+rain low            0.063  (n=253)
+    clear                    0.017  (n=9868)
+    night high               0.215  (n=2544)
+    night low                0.084  (n=1464)
+    rain high                0.157  (n=2795)
+    rain low                 0.109  (n=1602)
+
+== val: 25 episodes, 6619 frames
+  failure_rate                 0.0494
+  forecast_positive_rate_k     0.1065
+  frames_with_miss             0.0483
+  frames_with_phantom          0.0011
+  zone_occupied                0.4233
+  speed_p10_50_90              [0.0, 6.8, 12.1]
+  failures_involving_hazard    0.2599
+  hazard_visible_frames        0.3989
+  end_reasons                  {'horizon': 19, 'wreck': 6}
+  hazards                      {'occluded_stepout (not placed)': 17, 'occluded_stepout': 10, 'ped_stepout': 48, 'stalled_car (not placed)': 1, 'stalled_car': 1, 'stalled_car bend': 8}
+  failure rate by condition:
+    blur high                0.123  (n=713)
+    blur low                 0.024  (n=634)
+    blur+night high          0.046  (n=410)
+    blur+night low           0.000  (n=15)
+    blur+rain high           0.190  (n=764)
+    blur+rain low            0.000  (n=34)
+    clear                    0.009  (n=2765)
+    night high               0.016  (n=491)
+    night low                0.000  (n=277)
+    rain low                 0.054  (n=516)
+
+Gate 1 (failure rate in (0.05, 0.25)): {'overall_failure_rate': 0.1066, 'in_band': True, 'every_split_in_band': False, 'clear_weather_failures_present': False}
+wrote /Users/aditya/Desktop/PE3/data/dataset/stats.json
